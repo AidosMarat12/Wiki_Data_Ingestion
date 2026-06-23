@@ -1,0 +1,64 @@
+{
+  "tableName": "recentchange_raw",
+  "schemaName": "wikimedia",
+  "topicName": "wikimedia.recentchange.raw",
+  "key": {
+    "dataFormat": "raw",
+    "fields": []
+  },
+  "message": {
+    "dataFormat": "json",
+    "fields": [
+      {
+        "name": "id",
+        "mapping": "id",
+        "type": "BIGINT"
+      },
+      {
+        "name": "type",
+        "mapping": "type",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "wiki",
+        "mapping": "wiki",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "title",
+        "mapping": "title",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "user_name",
+        "mapping": "user",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "comment",
+        "mapping": "comment",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "bot",
+        "mapping": "bot",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "server_name",
+        "mapping": "server_name",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "server_url",
+        "mapping": "server_url",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "timestamp",
+        "mapping": "timestamp",
+        "type": "BIGINT"
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-# Wikimedia Live Change Intelligence Platform
+# Wiki_Data_Ingestion
 
 ## 1. Project Purpose
 
