@@ -1,0 +1,47 @@
+services:
+  superset-init:
+    build:
+      context: .
+      dockerfile: ./docker/superset/Dockerfile
+    container_name: wiki-superset-init
+    depends_on:
+      - trino
+    environment:
+      SUPERSET_CONFIG_PATH: /app/pythonpath/superset_config.py
+      SUPERSET_ADMIN_USERNAME: admin
+      SUPERSET_ADMIN_FIRSTNAME: Wiki
+      SUPERSET_ADMIN_LASTNAME: Admin
+      SUPERSET_ADMIN_EMAIL: admin@local.test
+      SUPERSET_ADMIN_PASSWORD: admin
+    volumes:
+      - ./docker/superset/superset_config.py:/app/pythonpath/superset_config.py
+      - ./docker/superset/init-admin.sh:/app/docker/superset/init-admin.sh
+      - superset_home:/app/superset_home
+    command:
+      - /bin/sh
+      - /app/docker/superset/init-admin.sh
+
+  superset:
+    build:
+      context: .
+      dockerfile: ./docker/superset/Dockerfile
+    container_name: wiki-superset
+    depends_on:
+      superset-init:
+        condition: service_completed_successfully
+      trino:
+        condition: service_started
+    environment:
+      SUPERSET_CONFIG_PATH: /app/pythonpath/superset_config.py
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./docker/superset/superset_config.py:/app/pythonpath/superset_config.py
+      - superset_home:/app/superset_home
+    command:
+      - /bin/sh
+      - -c
+      - superset run -h 0.0.0.0 -p 8088
+
+volumes:
+  superset_home:
