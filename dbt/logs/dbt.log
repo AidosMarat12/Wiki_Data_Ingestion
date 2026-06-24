@@ -1,0 +1,395 @@
+[0m12:07:55.802097 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10383dd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1048c5910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1048c5c40>]}
+
+
+============================== 12:07:55.805814 | 129f7ea5-e7a4-46ad-ba4d-93d636fc2dbe ==============================
+[0m12:07:55.805814 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:07:55.806310 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'invocation_command': 'dbt init wiki_dbt', 'warn_error': 'None', 'log_format': 'default', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'write_json': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'introspect': 'True', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'version_check': 'True', 'log_path': 'logs', 'no_print': 'None', 'static_parser': 'True', 'debug': 'False', 'use_colors': 'True', 'empty': 'None', 'profiles_dir': '/Users/aidosmarat/.dbt', 'quiet': 'False'}
+[0m12:07:55.816672 [debug] [MainThread]: Starter project path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m12:07:55.821067 [info ] [MainThread]: 
+Your new dbt project "wiki_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:07:55.821381 [info ] [MainThread]: Setting up your profile.
+[0m12:08:03.226382 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 7.480806, "process_in_blocks": "0", "process_kernel_time": 0.154986, "process_mem_max_rss": "102760448", "process_out_blocks": "0", "process_user_time": 0.871644}
+[0m12:08:03.226862 [debug] [MainThread]: Command `dbt init` succeeded at 12:08:03.226786 after 7.48 seconds
+[0m12:08:03.227145 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10383dd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104701b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1048c52e0>]}
+[0m12:08:03.227431 [debug] [MainThread]: Flushing usage events
+[0m12:08:04.290476 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:09:57.344386 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105462d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1064dd7f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1064dd4c0>]}
+
+
+============================== 12:09:57.348112 | 42179e91-22eb-482c-8010-14aad7041071 ==============================
+[0m12:09:57.348112 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:09:57.348538 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'target_path': 'None', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'use_colors': 'True', 'version_check': 'True', 'invocation_command': 'dbt debug', 'profiles_dir': '/Users/aidosmarat/.dbt', 'static_parser': 'True', 'empty': 'None', 'log_cache_events': 'False', 'write_json': 'True', 'log_format': 'default', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'debug': 'False', 'indirect_selection': 'eager', 'no_print': 'None', 'cache_selected_only': 'False', 'printer_width': '80'}
+[0m12:09:57.360497 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:09:57.360802 [info ] [MainThread]: python version: 3.9.6
+[0m12:09:57.360991 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:09:57.361165 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:09:57.364739 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:09:57.365541 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:09:57.472683 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:09:57.473019 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:09:57.473217 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:09:57.473419 [info ] [MainThread]: Configuration:
+[0m12:09:57.473598 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:09:57.473936 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:09:57.474165 [info ] [MainThread]: Required dependencies:
+[0m12:09:57.474407 [debug] [MainThread]: Executing "git --help"
+[0m12:09:57.489019 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:09:57.489642 [debug] [MainThread]: STDERR: "b''"
+[0m12:09:57.489904 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:09:57.490211 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:09:57.490541 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:09:57.490754 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "essp_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+Runtime Error
+  Credentials in profile "cr_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+Runtime Error
+  Credentials in profile "wiki_dbt", target "dev" invalid: ['database name'] is not of type 'string'
+
+
+[0m12:09:57.490990 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml> not found
+
+[0m12:09:57.492888 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.20282188, "process_in_blocks": "0", "process_kernel_time": 0.154075, "process_mem_max_rss": "103333888", "process_out_blocks": "0", "process_user_time": 0.867145}
+[0m12:09:57.493297 [debug] [MainThread]: Command `dbt debug` failed at 12:09:57.493225 after 0.20 seconds
+[0m12:09:57.493656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105462d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105ddd550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105dc6970>]}
+[0m12:09:57.493979 [debug] [MainThread]: Flushing usage events
+[0m12:09:59.333827 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:14:37.695411 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10363cd00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1006810a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106c5daf0>]}
+
+
+============================== 12:14:37.698654 | c53c41af-4459-4436-b3ab-b60661ba9210 ==============================
+[0m12:14:37.698654 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:14:37.699023 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'no_print': 'None', 'debug': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_format': 'default', 'write_json': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'static_parser': 'True', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'profiles_dir': '/Users/aidosmarat/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'version_check': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'use_colors': 'True', 'introspect': 'True'}
+[0m12:14:37.708983 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:14:37.709280 [info ] [MainThread]: python version: 3.9.6
+[0m12:14:37.709468 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:14:37.709647 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:14:37.710152 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Syntax error near line 35
+  ------------------------------
+  32 |       type: vertica
+  33 |       username: "aidos_marat"
+  34 |       connection_timeout: 36000  
+  35 |       timeout: 36000  target: dev
+  36 | 
+  37 | 
+  38 | 
+  
+  Raw Error:
+  ------------------------------
+  mapping values are not allowed in this context
+    in "<unicode string>", line 35, column 29
+[0m12:14:37.711580 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.031147666, "process_in_blocks": "0", "process_kernel_time": 0.130618, "process_mem_max_rss": "99500032", "process_out_blocks": "0", "process_user_time": 0.768659}
+[0m12:14:37.711947 [debug] [MainThread]: Command `dbt debug` failed at 12:14:37.711883 after 0.03 seconds
+[0m12:14:37.712190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10363cd00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106c9c2e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106d29970>]}
+[0m12:14:37.712436 [debug] [MainThread]: Flushing usage events
+[0m12:14:38.696523 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:16:25.369525 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107b34d00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110fea7c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110feaaf0>]}
+
+
+============================== 12:16:25.372838 | e25117f9-2fcd-41d4-98ff-c83162f17611 ==============================
+[0m12:16:25.372838 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:16:25.373219 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'static_parser': 'True', 'warn_error': 'None', 'partial_parse': 'True', 'write_json': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'debug': 'False', 'indirect_selection': 'eager', 'printer_width': '80', 'use_colors': 'True', 'fail_fast': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'empty': 'None', 'log_cache_events': 'False', 'log_path': 'logs', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/aidosmarat/.dbt', 'quiet': 'False'}
+[0m12:16:25.382641 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:16:25.382932 [info ] [MainThread]: python version: 3.9.6
+[0m12:16:25.383125 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:16:25.383308 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:16:25.386703 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:16:25.387464 [info ] [MainThread]: target not specified in profile 'cr_prepare_prod', using 'default'
+[0m12:16:25.508243 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:16:25.508619 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:16:25.508825 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:16:25.509118 [info ] [MainThread]: Configuration:
+[0m12:16:25.509319 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:16:25.509500 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:16:25.509676 [info ] [MainThread]: Required dependencies:
+[0m12:16:25.509924 [debug] [MainThread]: Executing "git --help"
+[0m12:16:25.529196 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:16:25.529819 [debug] [MainThread]: STDERR: "b''"
+[0m12:16:25.530070 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:16:25.530315 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:16:25.530578 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:16:25.530767 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "essp_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+Runtime Error
+  The profile 'cr_prepare_prod' does not have a target named 'default'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:16:25.530955 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml> not found
+
+[0m12:16:25.532392 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.21188053, "process_in_blocks": "0", "process_kernel_time": 0.165528, "process_mem_max_rss": "104939520", "process_out_blocks": "0", "process_user_time": 0.905289}
+[0m12:16:25.532748 [debug] [MainThread]: Command `dbt debug` failed at 12:16:25.532667 after 0.21 seconds
+[0m12:16:25.533120 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107b34d00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11108f400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110fea100>]}
+[0m12:16:25.533451 [debug] [MainThread]: Flushing usage events
+[0m12:16:26.641680 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:17:08.267489 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103e74cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104efb730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104efba60>]}
+
+
+============================== 12:17:08.271009 | 00238e1d-ad15-48fb-a9e7-47032e70ef52 ==============================
+[0m12:17:08.271009 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:17:08.271412 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'printer_width': '80', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'no_print': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_cache_events': 'False', 'profiles_dir': '/Users/aidosmarat/.dbt', 'warn_error': 'None', 'debug': 'False', 'quiet': 'False', 'use_colors': 'True', 'version_check': 'True', 'log_path': 'logs', 'write_json': 'True', 'fail_fast': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt debug'}
+[0m12:17:08.282292 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:17:08.282664 [info ] [MainThread]: python version: 3.9.6
+[0m12:17:08.282859 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:17:08.283033 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:17:08.286213 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:17:08.286860 [info ] [MainThread]: target not specified in profile 'cr_prepare_prod', using 'default'
+[0m12:17:08.335338 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:17:08.335714 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:17:08.335908 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:17:08.336104 [info ] [MainThread]: Configuration:
+[0m12:17:08.336272 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:17:08.336437 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:17:08.336602 [info ] [MainThread]: Required dependencies:
+[0m12:17:08.336845 [debug] [MainThread]: Executing "git --help"
+[0m12:17:08.353495 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:17:08.354120 [debug] [MainThread]: STDERR: "b''"
+[0m12:17:08.354373 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:17:08.354616 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:17:08.354888 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:17:08.355083 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "essp_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+Runtime Error
+  The profile 'cr_prepare_prod' does not have a target named 'default'. The valid target names for this profile are:
+   - dev
+
+
+[0m12:17:08.355291 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml> not found
+
+[0m12:17:08.356568 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.13666333, "process_in_blocks": "0", "process_kernel_time": 0.132332, "process_mem_max_rss": "102809600", "process_out_blocks": "0", "process_user_time": 0.844401}
+[0m12:17:08.356891 [debug] [MainThread]: Command `dbt debug` failed at 12:17:08.356824 after 0.14 seconds
+[0m12:17:08.357228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103e74cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050e94c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104eca2e0>]}
+[0m12:17:08.357527 [debug] [MainThread]: Flushing usage events
+[0m12:17:09.112770 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:17:35.282707 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105d38d00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1209ea7c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1209eaaf0>]}
+
+
+============================== 12:17:35.286430 | 6b2856ce-bea9-4464-aaf7-1ae4aea9efaf ==============================
+[0m12:17:35.286430 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:17:35.286807 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'use_experimental_parser': 'False', 'static_parser': 'True', 'use_colors': 'True', 'no_print': 'None', 'invocation_command': 'dbt debug', 'profiles_dir': '/Users/aidosmarat/.dbt', 'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'log_format': 'default', 'version_check': 'True', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'fail_fast': 'False', 'empty': 'None', 'introspect': 'True', 'write_json': 'True', 'partial_parse': 'True', 'log_path': 'logs', 'warn_error': 'None'}
+[0m12:17:35.295760 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:17:35.296038 [info ] [MainThread]: python version: 3.9.6
+[0m12:17:35.296219 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:17:35.296390 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:17:35.299681 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:17:35.300372 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:17:35.347544 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:17:35.347942 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:17:35.348148 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:17:35.348356 [info ] [MainThread]: Configuration:
+[0m12:17:35.348536 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:17:35.348709 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:17:35.348879 [info ] [MainThread]: Required dependencies:
+[0m12:17:35.349146 [debug] [MainThread]: Executing "git --help"
+[0m12:17:35.366487 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:17:35.367134 [debug] [MainThread]: STDERR: "b''"
+[0m12:17:35.367400 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:17:35.367620 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:17:35.367893 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:17:35.368088 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "essp_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+Runtime Error
+  Credentials in profile "cr_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+
+[0m12:17:35.368276 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml> not found
+
+[0m12:17:35.369897 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.13216217, "process_in_blocks": "0", "process_kernel_time": 0.12789, "process_mem_max_rss": "102809600", "process_out_blocks": "0", "process_user_time": 0.8193}
+[0m12:17:35.370273 [debug] [MainThread]: Command `dbt debug` failed at 12:17:35.370199 after 0.13 seconds
+[0m12:17:35.370617 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105d38d00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120a8f400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1209ea100>]}
+[0m12:17:35.370939 [debug] [MainThread]: Flushing usage events
+[0m12:17:36.142010 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:18:58.119394 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10332dd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1059ea910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1059eac40>]}
+
+
+============================== 12:18:58.123048 | 0c40fc78-77ce-4906-a868-2aa171f5a345 ==============================
+[0m12:18:58.123048 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:18:58.123451 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'cache_selected_only': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'use_colors': 'True', 'printer_width': '80', 'partial_parse': 'True', 'write_json': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'no_print': 'None', 'profiles_dir': '/Users/aidosmarat/.dbt', 'debug': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'introspect': 'True', 'target_path': 'None'}
+[0m12:18:58.132917 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:18:58.133206 [info ] [MainThread]: python version: 3.9.6
+[0m12:18:58.133402 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:18:58.133592 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:18:58.137201 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:18:58.138121 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.vertica'
+[0m12:18:58.193246 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:18:58.193605 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:18:58.193794 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:18:58.193994 [info ] [MainThread]: Configuration:
+[0m12:18:58.194165 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m12:18:58.194333 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:18:58.194498 [info ] [MainThread]: Required dependencies:
+[0m12:18:58.194730 [debug] [MainThread]: Executing "git --help"
+[0m12:18:58.214940 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:18:58.215529 [debug] [MainThread]: STDERR: "b''"
+[0m12:18:58.215771 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:18:58.216003 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m12:18:58.216259 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:18:58.216438 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "essp_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+Runtime Error
+  Credentials in profile "cr_prepare_prod", target "dev" invalid: Runtime Error
+    Could not find adapter type vertica!
+
+
+[0m12:18:58.216617 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml> not found
+
+[0m12:18:58.218228 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.14832237, "process_in_blocks": "0", "process_kernel_time": 0.171111, "process_mem_max_rss": "93110272", "process_out_blocks": "0", "process_user_time": 0.885544}
+[0m12:18:58.218748 [debug] [MainThread]: Command `dbt debug` failed at 12:18:58.218649 after 0.15 seconds
+[0m12:18:58.219181 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10332dd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104f25b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103fdd7c0>]}
+[0m12:18:58.219529 [debug] [MainThread]: Flushing usage events
+[0m12:18:59.276956 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:21:08.136100 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10793ccd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10acea730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aceaa60>]}
+
+
+============================== 12:21:08.139611 | d6128efe-5810-4cfc-bef3-3b296a539981 ==============================
+[0m12:21:08.139611 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:21:08.139981 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'write_json': 'True', 'warn_error': 'None', 'quiet': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'introspect': 'True', 'version_check': 'True', 'profiles_dir': '/Users/aidosmarat/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'cache_selected_only': 'False', 'use_colors': 'True', 'empty': 'None'}
+[0m12:21:08.150327 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:21:08.150642 [info ] [MainThread]: python version: 3.9.6
+[0m12:21:08.150839 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:21:08.151028 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:21:08.202719 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:21:08.203067 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:21:08.203269 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:21:08.203467 [info ] [MainThread]: adapter type: trino
+[0m12:21:08.203645 [info ] [MainThread]: adapter version: 1.10.2
+[0m12:21:08.203833 [info ] [MainThread]: Configuration:
+[0m12:21:08.203997 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:21:08.204158 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:21:08.204320 [info ] [MainThread]: Required dependencies:
+[0m12:21:08.204557 [debug] [MainThread]: Executing "git --help"
+[0m12:21:08.228513 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:21:08.229125 [debug] [MainThread]: STDERR: "b''"
+[0m12:21:08.229365 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:21:08.229604 [info ] [MainThread]: Connection:
+[0m12:21:08.229837 [info ] [MainThread]:   host: localhost
+[0m12:21:08.230030 [info ] [MainThread]:   port: 8080
+[0m12:21:08.230203 [info ] [MainThread]:   user: dbt
+[0m12:21:08.230372 [info ] [MainThread]:   database: iceberg
+[0m12:21:08.230535 [info ] [MainThread]:   schema: analytics
+[0m12:21:08.230703 [info ] [MainThread]:   cert: None
+[0m12:21:08.230865 [info ] [MainThread]:   prepared_statements_enabled: True
+[0m12:21:08.231304 [info ] [MainThread]: Registered adapter: trino=1.10.2
+[0m12:21:08.307714 [debug] [MainThread]: Acquiring new trino connection 'debug'
+[0m12:21:08.358422 [debug] [MainThread]: Using trino connection "debug"
+[0m12:21:08.358721 [debug] [MainThread]: On debug: select 1 as id
+[0m12:21:08.358906 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:21:08.359078 [warn ] [MainThread]: [[33mWARNING[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.
+You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m12:21:08.359403 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': 'd6128efe-5810-4cfc-bef3-3b296a539981', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c01bd00>]}
+[0m12:21:08.401639 [debug] [MainThread]: SQL status: SUCCESS in 0.043 seconds
+[0m12:21:08.402339 [debug] [MainThread]: On debug: Close
+[0m12:21:08.402608 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:21:08.402825 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:21:08.403021 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml> not found
+
+[0m12:21:08.404507 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.3148678, "process_in_blocks": "0", "process_kernel_time": 0.198752, "process_mem_max_rss": "112082944", "process_out_blocks": "0", "process_user_time": 0.902489}
+[0m12:21:08.404901 [debug] [MainThread]: Command `dbt debug` failed at 12:21:08.404829 after 0.32 seconds
+[0m12:21:08.405146 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:21:08.405362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10793ccd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aebaa60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aed3850>]}
+[0m12:21:08.405615 [debug] [MainThread]: Flushing usage events
+[0m12:21:09.528243 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:23:06.748069 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107be9d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108c73910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108c73c10>]}
+
+
+============================== 12:23:06.751862 | d61c2a45-7a5e-4bb0-bbe9-129672999520 ==============================
+[0m12:23:06.751862 [info ] [MainThread]: Running with dbt=1.10.22
+[0m12:23:06.752238 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'log_path': '/Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/logs', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_format': 'default', 'introspect': 'True', 'quiet': 'False', 'partial_parse': 'True', 'profiles_dir': '/Users/aidosmarat/.dbt', 'fail_fast': 'False', 'cache_selected_only': 'False', 'debug': 'False', 'empty': 'None', 'invocation_command': 'dbt debug', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'warn_error': 'None', 'target_path': 'None', 'write_json': 'True', 'version_check': 'True'}
+[0m12:23:06.762081 [info ] [MainThread]: dbt version: 1.10.22
+[0m12:23:06.762351 [info ] [MainThread]: python version: 3.9.6
+[0m12:23:06.762539 [info ] [MainThread]: python path: /Users/aidosmarat/Documents/Wiki_Data_Ingestion/.venv/bin/python3
+[0m12:23:06.762721 [info ] [MainThread]: os info: macOS-15.0-arm64-arm-64bit
+[0m12:23:06.813899 [info ] [MainThread]: Using profiles dir at /Users/aidosmarat/.dbt
+[0m12:23:06.814229 [info ] [MainThread]: Using profiles.yml file at /Users/aidosmarat/.dbt/profiles.yml
+[0m12:23:06.814421 [info ] [MainThread]: Using dbt_project.yml file at /Users/aidosmarat/Documents/Wiki_Data_Ingestion/dbt/dbt_project.yml
+[0m12:23:06.814623 [info ] [MainThread]: adapter type: trino
+[0m12:23:06.814794 [info ] [MainThread]: adapter version: 1.10.2
+[0m12:23:06.880228 [info ] [MainThread]: Configuration:
+[0m12:23:06.880602 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:23:06.880798 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:23:06.880971 [info ] [MainThread]: Required dependencies:
+[0m12:23:06.881309 [debug] [MainThread]: Executing "git --help"
+[0m12:23:06.896326 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:23:06.896931 [debug] [MainThread]: STDERR: "b''"
+[0m12:23:06.897176 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:23:06.897396 [info ] [MainThread]: Connection:
+[0m12:23:06.897791 [info ] [MainThread]:   host: localhost
+[0m12:23:06.898169 [info ] [MainThread]:   port: 8080
+[0m12:23:06.898413 [info ] [MainThread]:   user: dbt
+[0m12:23:06.898600 [info ] [MainThread]:   database: iceberg
+[0m12:23:06.898803 [info ] [MainThread]:   schema: analytics
+[0m12:23:06.899024 [info ] [MainThread]:   cert: None
+[0m12:23:06.899205 [info ] [MainThread]:   prepared_statements_enabled: True
+[0m12:23:06.899684 [info ] [MainThread]: Registered adapter: trino=1.10.2
+[0m12:23:06.977693 [debug] [MainThread]: Acquiring new trino connection 'debug'
+[0m12:23:07.010073 [debug] [MainThread]: Using trino connection "debug"
+[0m12:23:07.010335 [debug] [MainThread]: On debug: select 1 as id
+[0m12:23:07.010513 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:23:07.010670 [warn ] [MainThread]: [[33mWARNING[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.
+You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m12:23:07.010973 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': 'd61c2a45-7a5e-4bb0-bbe9-129672999520', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109537f40>]}
+[0m12:23:07.091577 [debug] [MainThread]: SQL status: SUCCESS in 0.081 seconds
+[0m12:23:07.092347 [debug] [MainThread]: On debug: Close
+[0m12:23:07.092641 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:23:07.092881 [info ] [MainThread]: [32mAll checks passed![0m
+[0m12:23:07.094533 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.39578766, "process_in_blocks": "0", "process_kernel_time": 0.197651, "process_mem_max_rss": "112918528", "process_out_blocks": "0", "process_user_time": 0.985323}
+[0m12:23:07.095035 [debug] [MainThread]: Command `dbt debug` succeeded at 12:23:07.094945 after 0.40 seconds
+[0m12:23:07.095306 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:23:07.095553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107be9d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fec3a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108c39040>]}
+[0m12:23:07.095847 [debug] [MainThread]: Flushing usage events
+[0m12:23:08.304615 [debug] [MainThread]: An error was encountered while trying to flush usage events

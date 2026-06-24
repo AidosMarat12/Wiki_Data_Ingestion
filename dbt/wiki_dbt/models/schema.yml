@@ -1,0 +1,38 @@
+version: 2
+
+sources:
+  - name: wikimedia_iceberg
+    database: iceberg
+    schema: wikimedia
+    tables:
+      - name: recentchange_cleaned_zstd
+        columns:
+          - name: event_id
+            tests:
+              - not_null
+
+models:
+  - name: wiki_recentchange
+    columns:
+      - name: event_id
+        tests:
+          - not_null
+          - unique
+
+      - name: wiki
+        tests:
+          - not_null
+
+      - name: event_time
+        tests:
+          - not_null
+
+  - name: wiki_activity_minute
+    columns:
+      - name: minute_bucket
+        tests:
+          - not_null
+
+      - name: wiki
+        tests:
+          - not_null

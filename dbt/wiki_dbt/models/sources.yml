@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: wikimedia_iceberg
+    database: iceberg
+    schema: wikimedia
+    tables:
+      - name: recentchange_cleaned_zstd
