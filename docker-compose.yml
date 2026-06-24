@@ -75,6 +75,50 @@ services:
       CATALOG_S3_ENDPOINT: "http://minio:9000"
       CATALOG_S3_PATH__STYLE__ACCESS: "true"
 
+
+
+  postgres:
+    image: postgres:16
+    container_name: wiki-postgres
+    environment:
+      POSTGRES_DB: "iceberg_catalog"
+      POSTGRES_USER: "iceberg"
+      POSTGRES_PASSWORD: "iceberg_password"
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U iceberg -d iceberg_catalog"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  iceberg-rest-pg:
+    image: tabulario/iceberg-rest:latest
+    container_name: wiki-iceberg-rest-pg
+    depends_on:
+      minio:
+        condition: service_healthy
+      minio-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8182:8181"
+    environment:
+      AWS_ACCESS_KEY_ID: "minioadmin"
+      AWS_SECRET_ACCESS_KEY: "minioadmin123"
+      AWS_REGION: "us-east-1"
+      CATALOG_CATALOG__IMPL: "org.apache.iceberg.jdbc.JdbcCatalog"
+      CATALOG_URI: "jdbc:postgresql://postgres:5432/iceberg_catalog"
+      CATALOG_JDBC_USER: "iceberg"
+      CATALOG_JDBC_PASSWORD: "iceberg_password"
+      CATALOG_WAREHOUSE: "s3://warehouse"
+      CATALOG_IO__IMPL: "org.apache.iceberg.aws.s3.S3FileIO"
+      CATALOG_S3_ENDPOINT: "http://minio:9000"
+      CATALOG_S3_PATH__STYLE__ACCESS: "true"
+
   trino:
     image: trinodb/trino:latest
     container_name: wiki-trino
@@ -93,3 +137,4 @@ volumes:
   kafka_data:
   minio_data:
   trino_data:
+  postgres_data:
