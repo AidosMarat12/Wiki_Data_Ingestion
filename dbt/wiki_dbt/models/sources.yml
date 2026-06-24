@@ -6,3 +6,7 @@ sources:
     schema: wikimedia
     tables:
       - name: recentchange_cleaned_zstd
+        columns:
+          - name: event_id
+            tests:
+              - not_null
