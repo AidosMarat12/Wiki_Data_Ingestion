@@ -56,24 +56,24 @@ services:
         /usr/bin/mc anonymous set private local/warehouse
         exit 0
 
-  iceberg-rest:
-    image: tabulario/iceberg-rest:latest
-    container_name: wiki-iceberg-rest
-    depends_on:
-      minio:
-        condition: service_healthy
-      minio-init:
-        condition: service_completed_successfully
-    ports:
-      - "8181:8181"
-    environment:
-      AWS_ACCESS_KEY_ID: "minioadmin"
-      AWS_SECRET_ACCESS_KEY: "minioadmin123"
-      AWS_REGION: "us-east-1"
-      CATALOG_WAREHOUSE: "s3://warehouse"
-      CATALOG_IO__IMPL: "org.apache.iceberg.aws.s3.S3FileIO"
-      CATALOG_S3_ENDPOINT: "http://minio:9000"
-      CATALOG_S3_PATH__STYLE__ACCESS: "true"
+  # iceberg-rest:
+  #   image: tabulario/iceberg-rest:latest
+  #   container_name: wiki-iceberg-rest
+  #   depends_on:
+  #     minio:
+  #       condition: service_healthy
+  #     minio-init:
+  #       condition: service_completed_successfully
+  #   ports:
+  #     - "8181:8181"
+  #   environment:
+  #     AWS_ACCESS_KEY_ID: "minioadmin"
+  #     AWS_SECRET_ACCESS_KEY: "minioadmin123"
+  #     AWS_REGION: "us-east-1"
+  #     CATALOG_WAREHOUSE: "s3://warehouse"
+  #     CATALOG_IO__IMPL: "org.apache.iceberg.aws.s3.S3FileIO"
+  #     CATALOG_S3_ENDPOINT: "http://minio:9000"
+  #     CATALOG_S3_PATH__STYLE__ACCESS: "true"
 
 
 
@@ -94,9 +94,9 @@ services:
       timeout: 3s
       retries: 20
 
-  iceberg-rest-pg:
+  iceberg-rest:
     image: tabulario/iceberg-rest:latest
-    container_name: wiki-iceberg-rest-pg
+    container_name: wiki-iceberg-rest
     depends_on:
       minio:
         condition: service_healthy

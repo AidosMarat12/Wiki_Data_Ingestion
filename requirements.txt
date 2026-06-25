@@ -1,5 +1,7 @@
 requests==2.32.3
 kafka-python==2.0.2
-sqlalchemy
+sqlalchemy>=2.0.18
 dbt-core
 dbt-trino
+dlt[pyiceberg,s3]
+pandas
