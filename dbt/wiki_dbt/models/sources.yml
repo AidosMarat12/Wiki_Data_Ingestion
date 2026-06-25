@@ -1,12 +1,8 @@
 version: 2
 
 sources:
-  - name: wikimedia_iceberg
+  - name: bronze_iceberg
     database: iceberg
-    schema: wikimedia
+    schema: bronze
     tables:
-      - name: recentchange_cleaned_zstd
-        columns:
-          - name: event_id
-            tests:
-              - not_null
+      - name: wiki_recentchange_raw
